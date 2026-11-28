@@ -1,3 +1,5 @@
+# >>>>>>>>>> INDEFINITE HIATUS <<<<<<<<<<
+
 # 📋 OnlyToDo - A DevOps Project
 
 A simple To-Do web application built as a hands-on playground for practising SDLC, cloud, and infrastructure engineering. The app itself (task tracking with authentication) is intentionally minimal, the real work is everything underneath: the pipeline, infrastructure, and deployment architecture.
